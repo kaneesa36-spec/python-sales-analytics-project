@@ -1,0 +1,81 @@
+order_id,order_date,customer_name,region,category,product_name,quantity,unit_price,payment_mode,profit
+ORD0001,05-05-2024,Customer_1,East,Home Decor,Watch,3,1739,Cash,238
+ORD0002,19-07-2024,Customer_2,West,Toys,Jeans,4,746,Credit Card,496
+ORD0003,03-09-2024,Customer_3,North,Grocery,Shoes,7,1415,Cash,630
+ORD0004,11-06-2024,Customer_4,East,Electronics,TV,4,1272,UPI,296
+ORD0005,29-02-2024,Customer_5,East,Home Decor,Mobile,9,1735,Credit Card,125
+ORD0006,11-07-2024,Customer_6,West,Fashion,Blender,1,216,Cash,203
+ORD0007,13-03-2024,Customer_7,North,Home Decor,Fan,8,1395,Credit Card,484
+ORD0008,07-01-2024,Customer_8,North,Fashion,Mixer,7,1443,UPI,135
+ORD0009,17-02-2024,Customer_9,East,Fashion,TV,2,357,Credit Card,334
+ORD0010,30-04-2024,Customer_10,South,Home Decor,Watch,8,676,Credit Card,269
+ORD0011,28-06-2024,Customer_11,East,Toys,Blender,1,1269,Credit Card,118
+ORD0012,19-04-2024,Customer_12,East,Fashion,Jeans,9,1596,Credit Card,96
+ORD0013,06-02-2024,Customer_13,East,Fashion,Fan,9,717,UPI,143
+ORD0014,21-09-2024,Customer_14,East,Home Decor,Jeans,2,298,Wallet,502
+ORD0015,20-09-2024,Customer_15,West,Fashion,Laptop,7,1968,Credit Card,253
+ORD0016,12-03-2024,Customer_16,North,Fashion,Laptop,3,1260,Credit Card,267
+ORD0017,01-09-2024,Customer_17,West,Home Decor,Fan,7,479,Cash,523
+ORD0018,10-08-2024,Customer_18,West,Home Decor,Fan,9,1572,Credit Card,481
+ORD0019,11-03-2024,Customer_19,West,Electronics,Watch,4,696,Cash,390
+ORD0020,02-09-2024,Customer_20,East,Toys,Fan,1,501,Wallet,600
+ORD0021,07-09-2024,Customer_21,South,Toys,Shoes,2,380,UPI,661
+ORD0022,01-03-2024,Customer_22,North,Fashion,Jeans,1,806,UPI,338
+ORD0023,11-05-2024,Customer_23,South,Toys,TV,5,1322,Wallet,303
+ORD0024,31-03-2024,Customer_24,West,Fashion,T-shirt,5,899,UPI,406
+ORD0025,05-03-2024,Customer_25,West,Electronics,Fan,7,1192,Wallet,72
+ORD0026,20-02-2024,Customer_26,South,Home Decor,Mixer,9,1339,Wallet,571
+ORD0027,08-07-2024,Customer_27,South,Home Decor,Laptop,9,390,Wallet,149
+ORD0028,12-08-2024,Customer_28,South,Home Decor,Shoes,3,452,UPI,229
+ORD0029,03-08-2024,Customer_29,West,Toys,Blender,3,1180,Cash,272
+ORD0030,21-01-2024,Customer_30,West,Electronics,T-shirt,3,1127,Wallet,491
+ORD0031,12-06-2024,Customer_31,North,Toys,TV,4,1384,Credit Card,657
+ORD0032,19-06-2024,Customer_32,North,Toys,T-shirt,8,1479,UPI,374
+ORD0033,14-07-2024,Customer_33,West,Electronics,Fan,6,1546,Wallet,565
+ORD0034,20-01-2024,Customer_34,South,Electronics,Watch,8,327,Wallet,65
+ORD0035,07-06-2024,Customer_35,South,Electronics,Laptop,1,217,Credit Card,385
+ORD0036,20-05-2024,Customer_36,North,Electronics,Laptop,8,1958,Cash,307
+ORD0037,19-06-2024,Customer_37,West,Home Decor,Blender,4,765,Cash,546
+ORD0038,20-08-2024,Customer_38,North,Grocery,Watch,1,769,Cash,209
+ORD0039,22-05-2024,Customer_39,North,Grocery,Jeans,8,1546,Wallet,524
+ORD0040,25-05-2024,Customer_40,East,Electronics,Mobile,4,885,Wallet,429
+ORD0041,14-03-2024,Customer_41,East,Grocery,Shoes,6,825,Wallet,594
+ORD0042,02-09-2024,Customer_42,East,Grocery,Laptop,8,1511,UPI,476
+ORD0043,12-04-2024,Customer_43,South,Electronics,Mixer,4,1053,Credit Card,662
+ORD0044,17-09-2024,Customer_44,West,Grocery,Laptop,3,1886,Wallet,317
+ORD0045,23-08-2024,Customer_45,West,Toys,T-shirt,9,1161,Credit Card,626
+ORD0046,16-01-2024,Customer_46,West,Fashion,Laptop,3,1862,Credit Card,466
+ORD0047,11-01-2024,Customer_47,West,Fashion,Laptop,9,354,Cash,217
+ORD0048,26-03-2024,Customer_48,East,Electronics,Mobile,2,689,UPI,92
+ORD0049,02-05-2024,Customer_49,South,Home Decor,Mobile,2,1609,Wallet,605
+ORD0050,21-02-2024,Customer_50,South,Electronics,TV,2,984,Cash,334
+ORD0051,09-07-2024,Customer_51,East,Home Decor,Jeans,6,1327,Cash,446
+ORD0052,06-07-2024,Customer_52,South,Fashion,Mixer,3,1616,Wallet,61
+ORD0053,09-09-2024,Customer_53,East,Electronics,Laptop,9,445,Credit Card,656
+ORD0054,17-03-2024,Customer_54,West,Toys,Laptop,4,1399,Cash,351
+ORD0055,16-06-2024,Customer_55,East,Grocery,Shoes,1,1262,Credit Card,302
+ORD0056,13-07-2024,Customer_56,West,Home Decor,Mobile,4,1700,UPI,548
+ORD0057,20-05-2024,Customer_57,West,Grocery,Mixer,1,1905,Credit Card,84
+ORD0058,21-05-2024,Customer_58,North,Grocery,Blender,5,958,UPI,139
+ORD0059,18-09-2024,Customer_59,East,Electronics,TV,4,737,Credit Card,654
+ORD0060,25-06-2024,Customer_60,North,Grocery,Jeans,8,1120,Cash,651
+ORD0061,25-05-2024,Customer_61,East,Toys,Watch,8,607,Cash,467
+ORD0062,09-01-2024,Customer_62,East,Grocery,Jeans,7,724,UPI,164
+ORD0063,17-01-2024,Customer_63,North,Electronics,T-shirt,3,1027,Wallet,666
+ORD0064,22-08-2024,Customer_64,North,Toys,Laptop,1,1729,UPI,245
+ORD0065,03-03-2024,Customer_65,East,Fashion,TV,1,1102,UPI,550
+ORD0066,02-06-2024,Customer_66,South,Grocery,T-shirt,3,235,Credit Card,675
+ORD0067,28-07-2024,Customer_67,West,Electronics,Mixer,6,884,Credit Card,542
+ORD0068,16-05-2024,Customer_68,North,Fashion,Watch,7,219,UPI,124
+ORD0069,12-09-2024,Customer_69,West,Fashion,Mobile,6,520,Cash,462
+ORD0070,27-01-2024,Customer_70,South,Home Decor,TV,6,1999,Credit Card,425
+ORD0071,21-02-2024,Customer_71,South,Toys,TV,6,711,Wallet,469
+ORD0072,13-01-2024,Customer_72,South,Grocery,Laptop,3,599,Credit Card,326
+ORD0073,08-06-2024,Customer_73,North,Electronics,Fan,6,853,Credit Card,443
+ORD0074,01-07-2024,Customer_74,South,Home Decor,TV,8,1171,Wallet,506
+ORD0075,19-09-2024,Customer_75,North,Toys,Shoes,2,670,UPI,241
+ORD0076,02-05-2024,Customer_76,South,Home Decor,Watch,5,1366,Wallet,148
+ORD0077,05-04-2024,Customer_77,West,Toys,Watch,1,1315,UPI,597
+ORD0078,03-03-2024,Customer_78,West,Toys,Shoes,1,1577,UPI,145
+ORD0079,14-08-2024,Customer_79,East,Grocery,Blender,5,1033,UPI,239
+ORD0080,21-04-2024,Customer_80,West,Toys,Shoes,3,926,Wallet,86
